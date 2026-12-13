@@ -1,0 +1,470 @@
+/* ==========================================================================
+   SafeSense Street — Clean Dark & Black Stylesheet (Roboto, No Animations)
+   ========================================================================== */
+
+:root {
+  --bg-black: #000000;
+  --bg-card: #0e0e10;
+  --bg-inset: #16161a;
+  --border-dark: #26262b;
+
+  --text-white: #ffffff;
+  --text-muted: #b8b8c2;
+  --text-dim: #8e8e99;
+
+  /* Minimal purposeful colours from logo.png */
+  --green: #3cc87a;
+  --amber: #f6b95a;
+  --blue: #4f8ac8;
+
+  --font-sans: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --max-width: 960px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  scroll-padding-top: 76px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text-white);
+  background-color: var(--bg-black);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+  background-color: #1f1f24;
+  color: var(--text-white);
+}
+
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 1000;
+  padding: 0.65rem 1.1rem;
+  background-color: var(--text-white);
+  color: var(--bg-black);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* ==========================================================================
+   Navbar
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--bg-black);
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  gap: 1rem;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: var(--text-white);
+  font-weight: 700;
+  font-size: 1.08rem;
+}
+
+.brand-logo {
+  border-radius: 22%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.primary-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.nav-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.98rem;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: var(--text-white);
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   Main & App Header
+   ========================================================================== */
+.page-main {
+  padding-block: 2.5rem 4rem;
+}
+
+.app-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding-bottom: 2.25rem;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.app-logo {
+  width: 88px;
+  height: 88px;
+  border-radius: 22%;
+  border: 1px solid var(--border-dark);
+}
+
+.app-title {
+  margin: 0 0 0.25rem;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.app-tagline {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 1.08rem;
+  font-weight: 400;
+}
+
+/* ==========================================================================
+   Sections
+   ========================================================================== */
+.section {
+  padding-top: 2.75rem;
+}
+
+.section-title {
+  margin: 0 0 1.25rem;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================================================
+   Downloads
+   ========================================================================== */
+.download-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.platform-name {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.platform-sub {
+  margin: 0.15rem 0 0;
+  font-size: 0.94rem;
+  color: var(--text-dim);
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+}
+
+.tag-apk {
+  background-color: rgba(60, 200, 122, 0.16);
+  color: var(--green);
+  border: 1px solid var(--green);
+}
+
+.tag-ipa {
+  background-color: rgba(79, 138, 200, 0.16);
+  color: #84bdf8;
+  border: 1px solid var(--blue);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.btn-download {
+  background-color: var(--green);
+  color: var(--bg-black);
+}
+
+.btn-download:hover,
+.btn-download:focus-visible {
+  background-color: #55db90;
+}
+
+.btn-ios {
+  background-color: var(--blue);
+  color: var(--bg-black);
+}
+
+.btn-ios:hover,
+.btn-ios:focus-visible {
+  background-color: #71a9e3;
+}
+
+.btn-disabled,
+.btn[aria-disabled="true"] {
+  background-color: #1c1c21;
+  color: var(--text-muted);
+  border-color: #303038;
+  cursor: not-allowed;
+}
+
+.status-text {
+  margin: -0.45rem 0 0;
+  font-size: 0.9rem;
+  color: var(--text-dim);
+  min-height: 1.3em;
+}
+
+.status-text:empty {
+  display: none;
+}
+
+.steps-block {
+  background-color: var(--bg-inset);
+  border: 1px solid var(--border-dark);
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+}
+
+.steps-heading {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-white);
+}
+
+.steps-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
+.steps-list li + li {
+  margin-top: 0.4rem;
+}
+
+.note-block {
+  margin-top: 0;
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  background-color: var(--bg-inset);
+  border: 1px solid var(--border-dark);
+  border-left-width: 4px;
+}
+
+.note-android {
+  border-left-color: var(--amber);
+}
+
+.note-android .note-label {
+  color: var(--amber);
+}
+
+.note-ios {
+  border-left-color: var(--blue);
+}
+
+.note-ios .note-label {
+  color: #84bdf8;
+}
+
+.note-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.25rem;
+}
+
+.note-text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   Made By
+   ========================================================================== */
+.creator-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.creator-photo {
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #2e2e36;
+  flex-shrink: 0;
+}
+
+.creator-details {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+}
+
+.detail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.detail-row dt {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-dim);
+}
+
+.detail-row dd {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-white);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  border-top: 1px solid var(--border-dark);
+  padding-block: 1.5rem;
+  color: var(--text-dim);
+  font-size: 0.92rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+@media (min-width: 640px) {
+  .app-header {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .download-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .creator-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

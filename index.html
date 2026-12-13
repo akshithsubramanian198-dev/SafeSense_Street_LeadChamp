@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeSense Street</title>
+  <meta name="description" content="SafeSense Street — Safer streets for everyone. Built with MIT App Inventor by S Akshith.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#top" class="brand-link" aria-label="SafeSense Street home">
+        <img src="logo.png" alt="SafeSense Street app logo" class="brand-logo" width="38" height="38">
+        <span class="brand-name">SafeSense Street</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#downloads" class="nav-link">Downloads</a>
+        <a href="#made-by" class="nav-link">Made By</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container page-main">
+    <!-- App Name & Logo -->
+    <section class="app-header" aria-labelledby="app-title">
+      <img
+        src="logo.png"
+        alt="SafeSense Street logo: a white shield with a green checkmark pin on a dark road"
+        class="app-logo"
+        width="96"
+        height="96">
+      <div class="app-intro">
+        <h1 id="app-title" class="app-title">SafeSense Street</h1>
+        <p class="app-tagline">Let's make our country Safe and Inclusive! 🫂</p>
+      </div>
+    </section>
+
+    <!-- Downloads -->
+    <section id="downloads" class="section" aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading" class="section-title">Downloads📁</h2>
+
+      <div class="download-grid">
+        <!-- Android APK -->
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="platform-name">Android 🤖</h3>
+              <p class="platform-sub">Android phones &amp; tablets</p>
+            </div>
+            <span class="tag tag-apk">Apk</span>
+          </div>
+
+          <a
+            id="android-download-btn"
+            href="apk-files/SafeSense_Street.apk"
+            download="SafeSense_Street.apk"
+            class="btn btn-download"
+            data-apk-link>
+            <span data-apk-label>Download SafeSense Street ".apk" file! 📱</span>
+          </a>
+          <p class="status-text" id="android-status-note" aria-live="polite"></p>
+
+          <div class="steps-block">
+            <h4 class="steps-heading">Steps</h4>
+            <ol class="steps-list">
+              <li>Tap <strong>Download SafeSense_Street.apk</strong> above 👆.</li>
+              <li>Open the file from your browser downloads or <strong>Files</strong> app.</li>
+              <li>Allow <strong>Install unknown apps</strong> if prompted, then tap <strong>Install 📤</strong>.</li>
+            </ol>
+          </div>
+
+          <div class="note-block note-android" role="note">
+            <span class="note-label">Important Note ⚠️</span>
+            <p class="note-text">
+              Android asks for permission before installing <code>.apk</code> files outside the Play Store. You can turn off unknown-app installation in Settings after setup finishes.
+            </p>
+          </div>
+        </article>
+
+        <!-- iOS IPA -->
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="platform-name">iOS</h3>
+              <p class="platform-sub">iPhone &amp; iPad</p>
+            </div>
+            <span class="tag tag-ipa">Ipa</span>
+          </div>
+
+          <a
+            id="ios-download-btn"
+            class="btn btn-disabled"
+            role="status"
+            aria-disabled="true"
+            data-ipa-link>
+            <span data-ipa-label>Coming soon 🕒 💤</span>
+          </a>
+          <p class="status-text" id="ios-status-note" aria-live="polite"></p>
+          <div class="note-block note-ios" role="note">
+            <span class="note-label">Important Note</span>
+            <p class="note-text">
+              Ad Hoc build: installs only on registered devices. Unregistered iPhones and iPads cannot install or open the <code>.ipa</code> file.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Made By -->
+    <section id="made-by" class="section" aria-labelledby="made-by-heading">
+      <h2 id="made-by-heading" class="section-title">Made By 🧑‍💻</h2>
+
+      <div class="creator-card">
+        <img
+          src="creator.png"
+          alt="Portrait photo of S Akshith"
+          class="creator-photo"
+          width="140"
+          height="140">
+
+        <dl class="creator-details">
+          <div class="detail-row">
+            
+            <dd>S Akshith 👋</dd>
+          </div>
+          <div class="detail-row">
+            
+            <dd>Class 7 🎒</dd>
+          </div>
+          <div class="detail-row">
+            
+            <dd>Little Flower Matriculation Higher Secondary School 🎓</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>SafeSense Street</span>
+      <span>Made by S Akshith, Little Flower Matriculation Higher Secondary School!</span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
