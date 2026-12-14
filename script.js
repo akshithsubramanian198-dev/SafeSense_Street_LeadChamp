@@ -2,6 +2,31 @@
   'use strict';
 
   /* ------------------------------------------------------------------------
+     0. Refresh Splash Loading Animation (3 loops)
+     ------------------------------------------------------------------------ */
+  const pageLoader = document.getElementById('page-loader');
+  if (pageLoader) {
+    const FADE_DURATION_MS = 280;
+    const FALLBACK_TIMEOUT_MS = 5200;
+    let dismissed = false;
+
+    const dismissLoader = () => {
+      if (dismissed) return;
+      dismissed = true;
+      pageLoader.classList.add('is-hidden');
+      window.setTimeout(() => {
+        pageLoader.remove();
+      }, FADE_DURATION_MS + 40);
+    };
+
+    const lastDot = pageLoader.querySelector('.loader-dot:last-child');
+    if (lastDot) {
+      lastDot.addEventListener('animationend', dismissLoader, { once: true });
+    }
+    window.setTimeout(dismissLoader, FALLBACK_TIMEOUT_MS);
+  }
+
+  /* ------------------------------------------------------------------------
      1. Accessible Mobile Navigation Toggle
      ------------------------------------------------------------------------ */
   const navToggle = document.getElementById('nav-toggle');
